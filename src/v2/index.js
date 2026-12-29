@@ -1,0 +1,13 @@
+export { resolveDefaultConfigPath, resolveDefaultRootPath } from "./paths.js";
+export { checkArgs } from "./checks/01-checkArgs.js";
+export { checkGitUrl } from "./checks/02-checkGitUrl.js";
+export { checkDomain } from "./checks/03-checkDomain.js";
+export { checkTools } from "./checks/04-checkTools.js";
+export { checkCaddyConfig } from "./checks/05-checkCaddyConfig.js";
+export { checkDomainNotInCaddy } from "./checks/06-checkDomainNotInCaddy.js";
+export { checkFolderNotOnDisk } from "./checks/07-checkFolderNotOnDisk.js";
+export { checkDnsResolves } from "./checks/08-checkDnsResolves.js";
+export { checkDnsMatchesServer, isPrivateIp, getLocalInterfaceIps, getPublicIp } from "./checks/09-checkDnsMatchesServer.js";
+export { checkGitRepoPublic } from "./checks/10-checkGitRepoPublic.js";
+export { orchestrate } from "./orchestrate.js";
+export { default } from "./orchestrate.js";

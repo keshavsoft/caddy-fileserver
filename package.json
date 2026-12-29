@@ -1,12 +1,13 @@
 {
   "name": "caddy-fileserver",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Automate Ubuntu filesystem document roots, starter templates, and Caddy file_server routes for zero-configuration static site hosting.",
   "type": "module",
   "main": "./index.js",
   "exports": {
     ".": "./index.js",
     "./v1": "./src/v1/index.js",
+    "./v2": "./src/v2/index.js",
     "./cli": "./cli.js"
   },
   "bin": {
